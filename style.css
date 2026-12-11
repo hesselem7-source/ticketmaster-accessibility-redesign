@@ -1,0 +1,510 @@
+
+/* ==========================
+   GENERAL PAGE STYLING
+========================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #202124;
+}
+
+button, select {
+    font: inherit;
+}
+
+
+/* ==========================
+   NAVIGATION BAR
+========================== */
+
+.site-header {
+    background-color: #026cdf;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   EVENT INFORMATION
+========================== */
+
+.event-info {
+    background-color: white;
+    padding: 35px 5%;
+    border-bottom: 1px solid #d9dce1;
+}
+
+.event-category {
+    color: #0056b3;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.event-info h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.event-details {
+    color: #444b55;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+
+/* ==========================
+   MAIN TICKET LAYOUT
+========================== */
+
+.ticket-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 25px;
+    padding: 30px 5%;
+    align-items: start;
+    overflow: visible;
+}
+
+.seating-container,
+.ticket-sidebar {
+    background-color: white;
+    border: 1px solid #d9dce1;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.seating-container h2,
+.ticket-sidebar h2 {
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.seating-container > p,
+.ticket-sidebar > p {
+    color: #555d68;
+    font-size: 14px;
+}
+
+
+/* ==========================
+   SEATING MAP LEGEND
+========================== */
+
+.seat-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 25px 0;
+    font-size: 13px;
+}
+
+.seat-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.legend-seat {
+    width: 17px;
+    height: 17px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.legend-seat.available {
+    background-color: #167447;
+}
+
+.legend-seat.selected {
+    background-color: #0056b3;
+}
+
+.legend-seat.unavailable {
+    background-color: #777777;
+}
+
+
+/* ==========================
+   STADIUM STAGE
+========================== */
+
+.stage {
+    background-color: #e6ebf2;
+    color: #26384d;
+    text-align: center;
+    padding: 18px;
+    margin: 30px auto;
+    max-width: 80%;
+    border-radius: 50% 50% 8px 8px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+
+/* ==========================
+   SEATING SECTIONS
+========================== */
+
+.seat-section {
+    background-color: #f7f9fc;
+    border: 1px solid #d9dce1;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.seat-section h3 {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.seat-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+
+/* ==========================
+   INDIVIDUAL SEAT BUTTONS
+========================== */
+
+.seat {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.seat.available {
+    background-color: #167447;
+    color: white;
+    border-color: #167447;
+}
+
+.seat.available:hover {
+    background-color: #052716;
+}
+
+.seat.selected {
+    background-color: #0057b8;
+    color: white;
+    border: 2px solid #003d80;
+    font-weight: bold;
+    position: relative;
+}
+
+.seat.selected::after {
+    content: "✓";
+    position: absolute;
+    top: -7px;
+    right: -5px;
+    font-size: 13px;
+    background-color: white;
+    color: #003d80;
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.seat.unavailable {
+    background-color: #e0e0e0;
+    color: #424242;
+    cursor: not-allowed;
+}
+
+
+/* ==========================
+   KEYBOARD FOCUS INDICATORS
+========================== */
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+    outline: 4px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+
+/* ==========================
+   TICKET SIDEBAR
+========================== */
+
+.ticket-sidebar {
+    height: calc(100vh - 40px);
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    position: sticky;
+    top: 20px;
+    align-self: start;
+    padding-right: 15px;
+}
+
+.ticket-filters {
+    background-color: #f0f4f9;
+    border: 1px solid #d3dce8;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.ticket-filters h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.ticket-filters label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 18px 0 8px;
+    color: #26384d;
+}
+
+
+.ticket-filters select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #777777;
+    border-radius: 6px;
+    color: #202124;
+}
+
+#clear-filters {
+    margin-top: 15px;
+    padding: 10px 15px;
+    min-height: 44px;
+    background-color: white;
+    border: 1px solid #0056b3;
+    color: #0056b3;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   TICKET CARDS
+========================== */
+
+#results-count {
+    font-size: 13px;
+    color: #444b55;
+    margin-bottom: 15px;
+}
+
+.ticket-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd2dc;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ticket-card:hover {
+    border-color: #0056b3;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-card h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+.ticket-card p {
+    font-size: 14px;
+    color: #444b55;
+    margin: 7px 0;
+}
+
+.ticket-card strong {
+    display: block;
+    margin: 16px 0;
+    font-size: 19px;
+    color: #003d80;
+}
+
+.select-ticket {
+    width: 100%;
+    min-height: 46px;
+    background-color: #026cdf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.select-ticket:hover {
+    background-color: #0056b3;
+}
+
+
+/* ==========================
+   SMALLER SCREENS
+========================== */
+
+@media (max-width: 850px) {
+
+    .ticket-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ticket-sidebar {
+        max-height: none;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .event-info h1 {
+        font-size: 27px;
+    }
+
+    .seat-grid {
+        gap: 8px;
+    }
+
+}
+/* Selected seats summary */
+.selection-summary {
+    background-color: #f0f6fc;
+    border: 1px solid #b8d4ed;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0;
+}
+
+.selection-summary h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+    color: #003b71;
+}
+
+#selected-seats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    color: #333;
+    line-height: 1.5;
+}
+/* Individual selected seat tags */
+#selected-seats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.seat-tag {
+    display: inline-block;
+    background-color: #ffffff;
+    border: 1px solid #0057b8;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #003d80;
+    font-size: 14px;
+    font-weight: 600;
+}
+.seat-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.row-label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #26384d;
+}
+
+.seat-row .seat-grid {
+    width: 100%;
+}
+.seat-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.seat-tag button {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background-color: #e8eef5;
+    color: #26384d;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.seat-tag button:hover {
+    background-color: #d32f2f;
+    color: white;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticketmaster Redesign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="logo">ticketmaster</div>
+
+        <nav aria-label="Main navigation">
+            <a href="#tickets">Find Tickets</a>
+            <a href="#event-info">Event Information</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    
+<main>
+
+    <!-- Event Information -->
+    <section class="event-info" id="event-info">
+        <p class="event-category">CONCERT</p>
+        <h1>Summer Nights Tour</h1>
+        <p class="event-details">
+            Orlando, FL | Camping World Stadium
+        </p>
+        <p class="event-details">
+            Saturday, August 15, 2027 | 7:30 PM
+        </p>
+    </section>
+
+    <!-- Ticket Selection Area -->
+    <section class="ticket-layout" id="tickets">
+
+        <!-- LEFT SIDE: SEATING MAP -->
+        
+<div class="seating-container">
+
+    <h2>Select Your Seats</h2>
+    <p>Choose available seats from the seating map.</p>
+
+    <!-- Seating Map Legend -->
+    <div class="seat-legend" aria-label="Seat availability legend">
+        <span><span class="legend-seat available"></span> Available</span>
+        <span><span class="legend-seat selected"></span> Selected</span>
+        <span><span class="legend-seat unavailable"></span> Unavailable</span>
+    </div>
+
+    <!-- Selected Seats Summary -->
+    <div class="selection-summary">
+        <h3>Your Selected Seats</h3>
+        <div id="selected-seats">
+            No seats selected
+        </div>
+    </div>
+    <div id="seat-announcement" class="sr-only"
+     role="status"
+     aria-live="polite"
+     aria-atomic="true">
+</div>
+
+    <!-- Stadium Stage -->
+    <div class="stage">STAGE</div>
+
+    <!-- Section 102 -->
+   <div class="seat-section">
+    <h3>Section 102</h3>
+
+    <div class="seat-row">
+        <span class="row-label">Row A</span>
+        <div class="seat-grid" aria-label="Section 102, Row A">
+            <button class="seat available" data-section="102" data-row="A" data-seat="1" aria-label="Section 102, Row A, Seat 1" aria-pressed="false">1</button>
+            <button class="seat available" data-section="102" data-row="A" data-seat="2" aria-label="Section 102, Row A, Seat 2" aria-pressed="false">2</button>
+            <button class="seat unavailable" data-section="102" data-row="A" data-seat="3" disabled aria-label="Section 102, Row A, Seat 3, unavailable">3</button>
+            <button class="seat available" data-section="102" data-row="A" data-seat="4" aria-label="Section 102, Row A, Seat 4" aria-pressed="false">4</button>
+            <button class="seat available" data-section="102" data-row="A" data-seat="5" aria-label="Section 102, Row A, Seat 5" aria-pressed="false">5</button>
+        </div>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-label">Row B</span>
+        <div class="seat-grid" aria-label="Section 102, Row B">
+            <button class="seat available" data-section="102" data-row="B" data-seat="1" aria-label="Section 102, Row B, Seat 1" aria-pressed="false">1</button>
+            <button class="seat available" data-section="102" data-row="B" data-seat="2" aria-label="Section 102, Row B, Seat 2" aria-pressed="false">2</button>
+            <button class="seat available" data-section="102" data-row="B" data-seat="3" aria-label="Section 102, Row B, Seat 3" aria-pressed="false">3</button>
+            <button class="seat unavailable" data-section="102" data-row="B" data-seat="4" disabled aria-label="Section 102, Row B, Seat 4, unavailable">4</button>
+            <button class="seat available" data-section="102" data-row="B" data-seat="5" aria-label="Section 102, Row B, Seat 5" aria-pressed="false">5</button>
+        </div>
+    </div>
+</div>
+
+    <!-- Section 103 -->
+    <div class="seat-section">
+    <h3>Section 103</h3>
+
+    <div class="seat-row">
+        <span class="row-label">Row A</span>
+        <div class="seat-grid" aria-label="Section 103, Row A">
+            <button class="seat available" data-section="103" data-row="A" data-seat="1" aria-label="Section 103, Row A, Seat 1" aria-pressed="false">1</button>
+            <button class="seat available" data-section="103" data-row="A" data-seat="2" aria-label="Section 103, Row A, Seat 2" aria-pressed="false">2</button>
+            <button class="seat available" data-section="103" data-row="A" data-seat="3" aria-label="Section 103, Row A, Seat 3" aria-pressed="false">3</button>
+            <button class="seat available" data-section="103" data-row="A" data-seat="4" aria-label="Section 103, Row A, Seat 4" aria-pressed="false">4</button>
+            <button class="seat unavailable" data-section="103" data-row="A" data-seat="5" disabled aria-label="Section 103, Row A, Seat 5, unavailable">5</button>
+        </div>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-label">Row B</span>
+        <div class="seat-grid" aria-label="Section 103, Row B">
+            <button class="seat available" data-section="103" data-row="B" data-seat="1" aria-label="Section 103, Row B, Seat 1" aria-pressed="false">1</button>
+            <button class="seat unavailable" data-section="103" data-row="B" data-seat="2" disabled aria-label="Section 103, Row B, Seat 2, unavailable">2</button>
+            <button class="seat available" data-section="103" data-row="B" data-seat="3" aria-label="Section 103, Row B, Seat 3" aria-pressed="false">3</button>
+            <button class="seat available" data-section="103" data-row="B" data-seat="4" aria-label="Section 103, Row B, Seat 4" aria-pressed="false">4</button>
+            <button class="seat available" data-section="103" data-row="B" data-seat="5" aria-label="Section 103, Row B, Seat 5" aria-pressed="false">5</button>
+        </div>
+    </div>
+</div>
+
+<!-- Section 104 -->
+<div class="seat-section">
+    <h3>Section 104</h3>
+
+    <div class="seat-row">
+        <span class="row-label">Row A</span>
+        <div class="seat-grid" aria-label="Section 104, Row A">
+            <button class="seat available" data-section="104" data-row="A" data-seat="1" aria-label="Section 104, Row A, Seat 1" aria-pressed="false">1</button>
+            <button class="seat available" data-section="104" data-row="A" data-seat="2" aria-label="Section 104, Row A, Seat 2" aria-pressed="false">2</button>
+            <button class="seat available" data-section="104" data-row="A" data-seat="3" aria-label="Section 104, Row A, Seat 3" aria-pressed="false">3</button>
+            <button class="seat available" data-section="104" data-row="A" data-seat="4" aria-label="Section 104, Row A, Seat 4" aria-pressed="false">4</button>
+            <button class="seat available" data-section="104" data-row="A" data-seat="5" aria-label="Section 104, Row A, Seat 5" aria-pressed="false">5</button>
+        </div>
+    </div>
+
+    <div class="seat-row">
+        <span class="row-label">Row B</span>
+        <div class="seat-grid" aria-label="Section 104, Row B">
+            <button class="seat available" data-section="104" data-row="B" data-seat="1" aria-label="Section 104, Row B, Seat 1" aria-pressed="false">1</button>
+            <button class="seat available" data-section="104" data-row="B" data-seat="2" aria-label="Section 104, Row B, Seat 2" aria-pressed="false">2</button>
+            <button class="seat available" data-section="104" data-row="B" data-seat="3" aria-label="Section 104, Row B, Seat 3" aria-pressed="false">3</button>
+            <button class="seat available" data-section="104" data-row="B" data-seat="4" aria-label="Section 104, Row B, Seat 4" aria-pressed="false">4</button>
+            <button class="seat available" data-section="104" data-row="B" data-seat="5" aria-label="Section 104, Row B, Seat 5" aria-pressed="false">5</button>
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+
+        <!-- RIGHT SIDE: AVAILABLE TICKETS -->
+        <aside class="ticket-sidebar" aria-labelledby="available-heading">
+
+            <h2 id="available-heading">Available Tickets</h2>
+
+            <p>Browse all available seating options.</p>
+
+            <!-- FILTERS -->
+            
+
+<div class="ticket-filters">
+
+    <h3>Filter Tickets</h3>
+
+    <label for="section-filter">Filter by section</label>
+    <select id="section-filter">
+        <option value="all">All Sections</option>
+        <option value="102">Section 102</option>
+        <option value="103">Section 103</option>
+        <option value="104">Section 104</option>
+    </select>
+
+    <label for="seats-filter">Number of seats together</label>
+    <select id="seats-filter">
+        <option value="1">1 seat</option>
+        <option value="2">2 seats</option>
+        <option value="3">3 seats</option>
+        <option value="4">4 seats</option>
+    </select>
+
+    <button type="button" id="clear-filters">
+        Clear Filters
+    </button>
+
+</div>
+
+
+
+            <!-- TICKET LIST -->
+            
+<div class="ticket-list">
+
+    <p id="results-count">
+        Showing available seats
+    </p>
+
+    <p id="no-results" hidden>
+        No seats match your filters. Try changing or clearing your filters.
+    </p>
+
+    <div id="ticket-list">
+    <!-- Individual seat listings will be generated here -->
+</div>
+    </div>
+
+</div>
+
+
+        </aside>
+
+    </section>
+
+</main>
+
+</body>
+
+<script src="script.js"></script>
+</body>
+</html>
